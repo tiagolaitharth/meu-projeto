@@ -1,6 +1,1 @@
-mensagem = ("OI")
-
-print(mensagem)
-
-
-
+print("hello git e VSCOde")
