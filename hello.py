@@ -1,1 +1,2 @@
-print(hello git)
+print("hello git e VSCOde e testando e testando")
+
