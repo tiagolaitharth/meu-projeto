@@ -1,2 +1,6 @@
-print("hello git e VSCOde e testando e testando")
+mensagem = ("OI")
+
+print(mensagem)
+
+
 
